@@ -7,7 +7,7 @@ import lombok.experimental.FieldDefaults;
 
 @Data
 @FieldDefaults(level = AccessLevel.PRIVATE)
-public class EmployeeRequest {
+public class EmployerRequest {
      String name;
      String description;
 }
