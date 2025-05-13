@@ -1,4 +1,4 @@
-package org.example.jobportalsystem.repo;
+package org.example.jobportalsystem.repository;
 
 import org.example.jobportalsystem.entity.User;
 import org.springframework.data.jpa.repository.JpaRepository;

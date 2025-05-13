@@ -1,4 +1,4 @@
-package org.example.jobportalsystem.repo;
+package org.example.jobportalsystem.repository;
 
 import org.example.jobportalsystem.entity.Application;
 import org.example.jobportalsystem.entity.User;

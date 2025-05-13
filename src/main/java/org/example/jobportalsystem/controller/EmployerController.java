@@ -1,12 +1,8 @@
 package org.example.jobportalsystem.controller;
 
 import lombok.RequiredArgsConstructor;
-import org.aspectj.lang.annotation.DeclareWarning;
-import org.example.jobportalsystem.dto.request.CategoryRequest;
-import org.example.jobportalsystem.dto.request.EmployerRequest;
-import org.example.jobportalsystem.dto.response.CategoryResponse;
+import org.example.jobportalsystem.dto.request.EmployeeRequest;
 import org.example.jobportalsystem.dto.response.EmployerResponse;
-import org.example.jobportalsystem.service.CategoryService;
 import org.example.jobportalsystem.service.EmployerService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
@@ -18,7 +14,7 @@ public class EmployerController {
     private final EmployerService employerService;
 
     @PostMapping
-    public ResponseEntity<EmployerResponse> creat(@RequestBody EmployerRequest employerRequest) {
+    public ResponseEntity<EmployerResponse> creat(@RequestBody EmployeeRequest employerRequest) {
         return ResponseEntity.ok(employerService.create(employerRequest));
     }
 
@@ -33,7 +29,7 @@ public class EmployerController {
     }
 
     @PutMapping("/{id}")
-    public ResponseEntity<EmployerResponse> update(@PathVariable Long id, @RequestBody EmployerRequest employerRequest) {
+    public ResponseEntity<EmployerResponse> update(@PathVariable Long id, @RequestBody EmployeeRequest employerRequest) {
         return ResponseEntity.ok(employerService.update(id, employerRequest));
     }
 

@@ -5,7 +5,7 @@ import org.example.jobportalsystem.dto.request.CategoryRequest;
 import org.example.jobportalsystem.dto.response.CategoryResponse;
 import org.example.jobportalsystem.entity.Category;
 import org.example.jobportalsystem.mapper.CategoryMapper;
-import org.example.jobportalsystem.repo.CategoryRepository;
+import org.example.jobportalsystem.repository.CategoryRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;

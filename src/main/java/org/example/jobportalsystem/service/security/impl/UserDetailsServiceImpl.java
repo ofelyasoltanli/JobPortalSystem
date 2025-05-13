@@ -2,7 +2,7 @@ package org.example.jobportalsystem.service.security.impl;
 
 import jakarta.transaction.Transactional;
 import lombok.RequiredArgsConstructor;
-import org.example.jobportalsystem.repo.UserRepository;
+import org.example.jobportalsystem.repository.UserRepository;
 import org.springframework.security.core.userdetails.UserDetails;
 import org.springframework.security.core.userdetails.UserDetailsService;
 import org.springframework.security.core.userdetails.UsernameNotFoundException;

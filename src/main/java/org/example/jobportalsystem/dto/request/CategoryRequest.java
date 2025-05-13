@@ -1,10 +1,11 @@
 package org.example.jobportalsystem.dto.request;
 
-import lombok.Getter;
-import lombok.Setter;
+import lombok.AccessLevel;
+import lombok.Data;
+import lombok.experimental.FieldDefaults;
 
-@Getter
-@Setter
+@Data
+@FieldDefaults(level = AccessLevel.PRIVATE)
 public class CategoryRequest {
-    private String categoryName;
+     String categoryName;
 }

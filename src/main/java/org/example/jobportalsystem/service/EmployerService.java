@@ -1,11 +1,11 @@
 package org.example.jobportalsystem.service;
 
 import lombok.RequiredArgsConstructor;
-import org.example.jobportalsystem.dto.request.EmployerRequest;
+import org.example.jobportalsystem.dto.request.EmployeeRequest;
 import org.example.jobportalsystem.dto.response.EmployerResponse;
 import org.example.jobportalsystem.entity.Employer;
 import org.example.jobportalsystem.mapper.EmployerMapper;
-import org.example.jobportalsystem.repo.EmployerRepository;
+import org.example.jobportalsystem.repository.EmployeRepository;
 import org.springframework.stereotype.Service;
 
 import java.util.List;
@@ -15,10 +15,10 @@ import java.util.stream.Collectors;
 @RequiredArgsConstructor
 public class EmployerService {
 
-    private final EmployerRepository employerRepository;
+    private final EmployeRepository employerRepository;
     private final EmployerMapper employerMapper;
 
-    public EmployerResponse create(EmployerRequest request) {
+    public EmployerResponse create(EmployeeRequest request) {
         Employer employer = employerMapper.toEntity(request);
         return employerMapper.toResponse(employerRepository.save(employer));
     }
@@ -36,7 +36,7 @@ public class EmployerService {
                 .collect(Collectors.toList());
     }
 
-    public EmployerResponse update(Long id, EmployerRequest request) {
+    public EmployerResponse update(Long id, EmployeeRequest request) {
         Employer employer = employerRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Employer not found"));
         employer.setName(request.getName());
