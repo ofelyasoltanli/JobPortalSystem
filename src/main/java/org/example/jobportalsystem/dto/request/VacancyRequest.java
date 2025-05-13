@@ -1,16 +1,18 @@
 package org.example.jobportalsystem.dto.request;
 
-import lombok.Getter;
-import lombok.Setter;
 
-@Getter
-@Setter
+import lombok.AccessLevel;
+import lombok.Data;
+import lombok.experimental.FieldDefaults;
+
+@Data
+@FieldDefaults(level = AccessLevel.PRIVATE)
 public class VacancyRequest {
-    private String name;
-    private String description;
-    private String startDate;
-    private String endDate;
-    private String email;
-    private Long categoryId;
-    private Long employerId;
+     String name;
+     String description;
+     String startDate;
+     String endDate;
+     String email;
+     Long categoryId;
+     Long employerId;
 }

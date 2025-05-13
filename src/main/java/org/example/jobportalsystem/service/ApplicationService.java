@@ -7,8 +7,8 @@ import org.example.jobportalsystem.dto.response.AppliedVacancyDto;
 import org.example.jobportalsystem.entity.Application;
 import org.example.jobportalsystem.entity.User;
 import org.example.jobportalsystem.entity.Vacancy;
-import org.example.jobportalsystem.repo.ApplicationRepository;
-import org.example.jobportalsystem.repo.VacancyRepository;
+import org.example.jobportalsystem.repository.ApplicationRepository;
+import org.example.jobportalsystem.repository.VacancyRepository;
 import org.springframework.stereotype.Service;
 
 

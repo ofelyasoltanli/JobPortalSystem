@@ -5,7 +5,7 @@ import org.example.jobportalsystem.dto.request.VacancyRequest;
 import org.example.jobportalsystem.dto.response.VacancyResponse;
 import org.example.jobportalsystem.entity.Vacancy;
 import org.example.jobportalsystem.mapper.VacancyMapper;
-import org.example.jobportalsystem.repo.VacancyRepository;
+import org.example.jobportalsystem.repository.VacancyRepository;
 import org.springframework.stereotype.Service;
 
 
@@ -30,7 +30,7 @@ public class VacancyService {
         Vacancy existingVacancy = vacancyRepository.findById(id)
                 .orElseThrow(() -> new RuntimeException("Vacancy not found with id: " + id));
 
-        vacancyMapper.updateEntiy(existingVacancy, request);
+        vacancyMapper.updateEntity(existingVacancy, request);
         Vacancy updatedVacancy = vacancyRepository.save(existingVacancy);
         return vacancyMapper.toResponse(updatedVacancy);
     }
